@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Plant Disease Detector</h1>
+            <p>Upload a plant leaf image to identify diseases</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <div class="upload-content">
+                    <span class="upload-icon">📸</span>
+                    <p class="upload-text">Drag & Drop or Click to Upload</p>
+                    <p class="upload-hint">Supported formats: JPG, PNG, JPEG</p>
+                </div>
+                <input type="file" id="fileInput" accept="image/*" hidden>
+            </div>
+
+            <div class="preview-container" id="previewContainer" style="display:none;">
+                <img id="imagePreview" src="" alt="Preview">
+                <button id="removeImage" class="btn-remove">✕</button>
+            </div>
+
+            <button id="analyzeBtn" class="btn-analyze" disabled>
+                🔍 Analyze Image
+            </button>
+        </div>
+
+        <div id="loading" class="loading" style="display:none;">
+            <div class="spinner"></div>
+            <p>Analyzing your image...</p>
+        </div>
+
+        <div id="results" class="results"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
